@@ -1,0 +1,33 @@
+modelo	parametros	validacion	error_clasificacion	costo	seleccionado
+ArbolC	maxDepth=3,minInstancesPerNode=5	0.6088622541190695	0.3170108878662027		false
+ArbolC	maxDepth=3,minInstancesPerNode=20	0.6088622541190695	0.3170108878662027		false
+ArbolC	maxDepth=6,minInstancesPerNode=5	0.6983376427199669	0.2814288921315523		true
+ArbolC	maxDepth=6,minInstancesPerNode=20	0.6982727176227994	0.2814569536423841		false
+BosqueC	maxDepth=4,numTrees=25	0.6386031354972241	0.30337299360197556		false
+BosqueC	maxDepth=4,numTrees=50	0.6162470460778956	0.3138679986530475		false
+BosqueC	maxDepth=8,numTrees=25	0.7080386538056684	0.2698394881580425		false
+BosqueC	maxDepth=8,numTrees=50	0.7084357287899741	0.26969918060388376		true
+Logistica	elasticNetParam=0.0,regParam=0.0	0.5809687428873443	0.3451004602087776		true
+Logistica	elasticNetParam=0.0,regParam=0.01	0.44236004450753447	0.4072847682119205		false
+Logistica	elasticNetParam=0.0,regParam=0.1	0.44003393553046666	0.4082107980693681		false
+Logistica	elasticNetParam=0.5,regParam=0.0	0.5809687428873443	0.3451004602087776		false
+Logistica	elasticNetParam=0.5,regParam=0.01	0.4412169282273358	0.40776181389606014		false
+Logistica	elasticNetParam=0.5,regParam=0.1	0.44002617821119777	0.4082107980693681		false
+ArbolR	maxDepth=3,minInstancesPerNode=5	16.710530352943433			false
+ArbolR	maxDepth=3,minInstancesPerNode=20	16.710530352943433			false
+ArbolR	maxDepth=6,minInstancesPerNode=5	16.3376326781615			false
+ArbolR	maxDepth=6,minInstancesPerNode=20	15.623029048378296			true
+BosqueR	maxDepth=4,numTrees=25	18.38452701363538			false
+BosqueR	maxDepth=4,numTrees=50	18.425316543339093			false
+BosqueR	maxDepth=8,numTrees=25	16.251136130437025			false
+BosqueR	maxDepth=8,numTrees=50	16.246356234412733			true
+Lineal	elasticNetParam=0.0,regParam=0.0	7.809090355036519			true
+Lineal	elasticNetParam=0.0,regParam=0.01	7.81142729860581			false
+Lineal	elasticNetParam=0.0,regParam=0.1	7.833005696138993			false
+Lineal	elasticNetParam=0.5,regParam=0.0	7.809090355036519			false
+Lineal	elasticNetParam=0.5,regParam=0.01	7.8110806234571655			false
+Lineal	elasticNetParam=0.5,regParam=0.1	7.829582647095376			false
+KMeans	k=2	0.4218787221600052		535.5686242601289	false
+KMeans	k=3	0.44519867597590274		423.62491076462913	false
+KMeans	k=4	0.4486845134219512		258.7575290606665	false
+KMeans	k=5	0.4628060469161571		221.91264814948988	true
